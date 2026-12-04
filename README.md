@@ -1,2 +1,2 @@
 # csdistsys
-CSC 308 Distributed Systems Practical
+Distributed Systems Practical
